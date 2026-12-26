@@ -1,0 +1,35 @@
+{
+ "questions": 20,
+ "methods": {
+  "BM25": {
+   "precision@1": 0.45,
+   "precision@5": 0.25,
+   "recall@5": 0.688,
+   "MRR": 0.562
+  },
+  "semantic": {
+   "precision@1": 0.85,
+   "precision@5": 0.29,
+   "recall@5": 0.871,
+   "MRR": 0.892
+  },
+  "hybrid": {
+   "precision@1": 0.6,
+   "precision@5": 0.28,
+   "recall@5": 0.783,
+   "MRR": 0.704
+  },
+  "hybrid + rerank": {
+   "precision@1": 1.0,
+   "precision@5": 0.33,
+   "recall@5": 0.967,
+   "MRR": 1.0
+  },
+  "full (with drug-name filter)": {
+   "precision@1": 1.0,
+   "precision@5": 0.33,
+   "recall@5": 0.967,
+   "MRR": 1.0
+  }
+ }
+}

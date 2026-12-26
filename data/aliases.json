@@ -1,0 +1,18 @@
+{
+  "dolo": "paracetamol", "crocin": "paracetamol", "calpol": "paracetamol", "acetaminophen": "paracetamol",
+  "brufen": "ibuprofen", "voveran": "diclofenac",
+  "pan": "pantoprazole", "pantocid": "pantoprazole", "omez": "omeprazole",
+  "amoxicillin": "amoxycillin", "mox": "amoxycillin",
+  "augmentin": "amoxycillin + clavulanic acid", "clavam": "amoxycillin + clavulanic acid",
+  "azee": "azithromycin", "azithral": "azithromycin",
+  "zifi": "cefixime", "taxim-o": "cefixime",
+  "ciplox": "ciprofloxacin", "flagyl": "metronidazole", "metrogyl": "metronidazole",
+  "cetzine": "cetirizine", "cetirizine": "cetirizine", "levocet": "levocetirizine",
+  "montair": "montelukast", "asthalin": "salbutamol",
+  "domstal": "domperidone", "emeset": "ondansetron", "ondem": "ondansetron",
+  "amlong": "amlodipine", "telma": "telmisartan", "cardace": "ramipril",
+  "glycomet": "metformin", "amaryl": "glimepiride", "atorva": "atorvastatin",
+  "ecosprin": "acetylsalicylic acid", "aspirin": "acetylsalicylic acid",
+  "thyronorm": "levothyroxine", "eltroxin": "levothyroxine",
+  "aceclofenac": "aceclofenac", "zerodol": "aceclofenac"
+}

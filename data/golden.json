@@ -1,0 +1,22 @@
+[
+ {"q": "dose of paracetamol for an adult", "relevant": ["paracetamol"]},
+ {"q": "Dolo 650 how often can it be taken", "relevant": ["paracetamol"]},
+ {"q": "acid reflux medicine pantoprazole adult dose", "relevant": ["pantoprazole"]},
+ {"q": "Augmentin dose", "relevant": ["amoxycillin + clavulanic acid"]},
+ {"q": "amoxicillin dose for a child", "relevant": ["amoxycillin"]},
+ {"q": "azithromycin course", "relevant": ["azithromycin"]},
+ {"q": "starting dose of metformin", "relevant": ["metformin"]},
+ {"q": "amlodipine maximum dose", "relevant": ["amlodipine"]},
+ {"q": "can telmisartan be given in pregnancy", "relevant": ["telmisartan"]},
+ {"q": "ondansetron for vomiting", "relevant": ["ondansetron"]},
+ {"q": "salbutamol inhaler dose in asthma", "relevant": ["salbutamol"]},
+ {"q": "underactive thyroid replacement hormone", "relevant": ["levothyroxine", "thyroxine", "levothyroxine sodium"]},
+ {"q": "proton pump inhibitor for gastro-oesophageal reflux disease", "relevant": ["pantoprazole", "omeprazole"]},
+ {"q": "medicine to stop vomiting and nausea", "relevant": ["ondansetron", "domperidone", "metoclopramide", "promethazine"]},
+ {"q": "allergic rhinitis antihistamine", "relevant": ["levocetirizine", "loratadine", "chlorpheniramine", "promethazine", "fexofenadine"]},
+ {"q": "lowering high cholesterol statin", "relevant": ["atorvastatin", "simvastatin", "lovastatin", "rosuvastatin"]},
+ {"q": "sulphonylurea for type 2 diabetes", "relevant": ["glimepiride", "glibenclamide", "gliclazide", "glipizide"]},
+ {"q": "ACE inhibitor for hypertension", "relevant": ["ramipril", "enalapril", "lisinopril", "captopril"]},
+ {"q": "antibiotic for uncomplicated urinary tract infection", "relevant": ["nitrofurantoin", "norfloxacin", "ciprofloxacin", "co-trimoxazole"]},
+ {"q": "drug for acute migraine attack", "relevant": ["sumatriptan", "ergotamine", "paracetamol", "acetylsalicylic acid"]}
+]
