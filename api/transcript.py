@@ -50,11 +50,13 @@ def build_screen(settings: Settings, panels=()) -> gr.Blocks:
         return join(before, transcriber.text), f"⚠️ {transcriber.error}" if transcriber.error else "● Listening"
 
     async def end(transcriber, before):
+        unlocked = gr.update(interactive=True)
         if transcriber is None:
-            return None, gr.skip(), "", gr.update(interactive=True), gr.update(interactive=True)
+            return None, unlocked, "", unlocked
         text = await transcriber.finish()
         status = f"⚠️ {transcriber.error}" if transcriber.error else "Stopped. Check the text."
-        return None, join(before, text), status, gr.update(interactive=True), gr.update(interactive=True)
+        # One update for the box: listing it twice in the outputs left it locked.
+        return None, gr.update(value=join(before, text), interactive=True), status, unlocked
 
     # Uploaded files are removed from the server within an hour.
     with gr.Blocks(title="OPD Scribe", delete_cache=(3600, 3600)) as screen:
@@ -73,7 +75,7 @@ def build_screen(settings: Settings, panels=()) -> gr.Blocks:
         consent.change(lambda agreed: gr.update(visible=agreed), consent, mic)
         mic.start_recording(begin, [text, choice], [transcriber, before, status, text, choice])
         mic.stream(hear, [mic, transcriber, before], [text, status], stream_every=0.5, concurrency_limit=10)
-        mic.stop_recording(end, [transcriber, before], [transcriber, text, status, text, choice])
+        mic.stop_recording(end, [transcriber, before], [transcriber, text, status, choice])
         shared = Screen(screen, options, consent, text, choice, process)
         for panel in panels:
             panel(shared)
